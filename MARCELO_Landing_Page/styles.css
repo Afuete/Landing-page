@@ -1,0 +1,178 @@
+/* ------------------ General Page Styles ------------------ */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+/* ------------------ Navigation Bar ------------------ */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #222;
+}
+
+.navbar .logo {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-links li a:hover {
+    color: #e60023;
+}
+
+/* ------------------ Hero Section ------------------ */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background-color: #eee;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.hero-image {
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgb(0 0 0 / 15%);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* ------------------ Products Section ------------------ */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.product-card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+    width: 260px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 10%);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgb(0 0 0 / 20%);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.product-card h2 {
+    font-size: 1.2rem;
+    margin: 0.8rem 0;
+}
+
+.product-card p {
+    font-size: 0.95rem;
+    margin: 0.5rem 0;
+    color: #555;
+}
+
+.price {
+    display: block;
+    font-size: 1.2rem;
+    color: #e60023;
+    margin: 0.5rem 0;
+    font-weight: bold;
+}
+
+button {
+    background-color: #222;
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1rem;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* ------------------ Footer ------------------ */
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #222;
+    color: #fff;
+}
+
+/* ------------------ Responsive Design ------------------ */
+@media (max-width: 900px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-card {
+        width: 80%;
+        max-width: 300px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-image {
+        width: 80%;
+        height: auto;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+}
